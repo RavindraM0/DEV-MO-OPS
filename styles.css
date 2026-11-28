@@ -284,7 +284,7 @@ body {
   position: relative;
   min-height: 430px;
   overflow: hidden;
-  background: #dce5ef;
+  background: transparent;
 }
 
 .profile-photo::after {
@@ -299,8 +299,8 @@ body {
   height: 100%;
   position: absolute;
   inset: 0;
-  object-fit: cover;
-  object-position: center 18%;
+  object-fit: contain;
+  object-position: center bottom;
 }
 
 .photo-decoration {
